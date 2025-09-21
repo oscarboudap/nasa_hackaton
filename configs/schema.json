@@ -1,0 +1,19 @@
+{
+"type": "object",
+"properties": {
+"planet": {
+"type": "object",
+"properties": {
+"candidate_id": {"type": "string"},
+"mass": {"type": "object"},
+"radius": {"type": "object"},
+"orbit": {"type": "object"},
+"atmosphere": {"type": "object"},
+"habitability": {"type": "object"},
+"provenance": {"type": "object"}
+},
+"required": ["candidate_id", "orbit", "provenance"]
+}
+},
+"required": ["planet"]
+}

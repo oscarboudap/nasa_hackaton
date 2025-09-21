@@ -1,0 +1,11 @@
+model:
+  d_model: 128
+  nhead: 4
+  nlayers: 4
+  d_ff: 512
+  dropout: 0.1
+train:
+  batch_size: 64
+  lr: 3.0e-4
+  max_epochs: 20
+  seed: 42

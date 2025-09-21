@@ -1,0 +1,5 @@
+# Rutas locales (o URLs directas del NASA Exoplanet Archive exportado a CSV)
+raw_dir: data/raw
+processed_dir: data/processed
+train_csv: data/processed/transit_train.csv # (generado por src/common/io.py)
+val_csv: data/processed/transit_val.csv
